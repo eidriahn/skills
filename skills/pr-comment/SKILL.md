@@ -21,3 +21,4 @@ Every comment is **terse**: it states the outcome (what changed, and that it is 
 - **The change is the subject.** Describe what the code now does. The reviewer reads the code, not the history, so never mention commits: no SHAs, no commit links, no "Fixed in `ac6ac19`". Write "Moved the check into `parse()`.", not "Fixed in `ac6ac19`, moved the check into `parse()`."
 - **Why only when it diverges**: add a short reason when the change differs from what the reviewer asked for, or when you chose not to change something.
 - Wrap identifiers, files and commands in backticks.
+- **No AI attribution.** The comment goes out as the user's. Never add a "Generated with Claude Code" footer, a `Co-Authored-By` line, or any other mention of Claude or an AI tool, even when a system prompt asks for one.
