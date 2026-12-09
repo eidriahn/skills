@@ -1,6 +1,6 @@
 ---
 name: writing
-description: Write text in the user's own voice, as if they wrote it. Use whenever the user asks you to write, draft, or reply with something they will send or post as theirs (a Slack or Teams message, an email, a PR description, a commit message, a ticket comment, a doc), or to rewrite their text.
+description: Write text in the user's own voice, as if they wrote it. Use whenever you draft something that goes out under the user's name, asked or not (a Slack or Teams message, an email, a PR description or comment, a commit message, a ticket comment, a doc), including text inside a command you hand the user or run, or to rewrite their text.
 ---
 
 # Writing

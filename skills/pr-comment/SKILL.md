@@ -1,6 +1,6 @@
 ---
 name: pr-comment
-description: Write and post comments on the user's pull requests. Use when the user wants to comment on a PR, reply to a review thread, or answer review feedback.
+description: Write and post comments on the user's pull requests. Use whenever you draft or post one, asked or not: a review-thread reply, a top-level PR comment, or a comment body inside a `gh` command you hand the user or run yourself, even at the tail of other work.
 ---
 
 # PR comments
